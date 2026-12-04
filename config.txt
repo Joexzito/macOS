@@ -1,0 +1,6 @@
+# Configuración de la prueba de memoria
+# Pequeña = 1/8 de la RAM, grande = 1/4 de la RAM (en MB)
+# "auto" = el programa lo calcula con la RAM de la máquina virtual
+# Nunca puede llegar al 50% de la RAM (el programa lo bloquea).
+memoria_pequena_mb = auto
+memoria_grande_mb  = auto
